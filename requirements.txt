@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+tensorflow
+pydantic
+streamlit
+requests
+pandas
+scikit-learn
+pymongo
